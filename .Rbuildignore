@@ -6,8 +6,6 @@
 ^.make
 INSTALL[.]md
 OVERVIEW[.]md
-CONDUCTk[.]md
-CONTRIBUTING[.]md
 ^docs
 ^pkgdown
 
