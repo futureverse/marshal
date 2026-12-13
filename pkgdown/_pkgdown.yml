@@ -3,16 +3,28 @@ url: https://marshal.futureverse.org
 home:
   links:
   - text: Roadmap/Milestones
-    href: futureverse/marshal/milestones
+    href: https://github.com/futureverse/marshal/milestones
   - text: The Futureverse Project
     href: https://www.futureverse.org/
   - text: Futureverse User Forum
-    href: https://github.com/HenrikBengtsson/future/discussions
+    href: https://github.com/futureverse/future/discussions
+  sidebar:
+    structure: [links, license, futureverse_community, citation, authors, dev]
+    components:
+      futureverse_community:
+        title: Community
+        text: |
+          [Contributing guide](https://www.futureverse.org/contributing.html)
 
 navbar:
   structure:
-    right: [futureverse, pkgs, cran, github]
+    left: [intro, reference, articles, news]
+    right: [search, futureverse, pkgs, cran, github, lightswitch]
   components:
+
+    news:
+      text: News
+      href: news/index.html
     futureverse:
       icon: fas fa-home
       href: https://www.futureverse.org/
@@ -33,28 +45,37 @@ navbar:
         href: https://future.callr.futureverse.org
       - text: future.mirai (backend)
         href: https://future.mirai.futureverse.org
+      - text: future.mizu (backend)
+        href: https://future.mizu.futureverse.org
       - text: future.tests 
         href: https://future.tests.futureverse.org
+      - text: futurize (map-reduce)
+        href: https://futurize.futureverse.org
       - text: globals 
         href: https://globals.futureverse.org
       - text: listenv 
         href: https://listenv.futureverse.org
       - text: parallelly 
         href: https://parallelly.futureverse.org
+      - text: progressify 
+        href: https://progressify.futureverse.org
       - text: progressr 
         href: https://progressr.futureverse.org
-      - text: BiocParallel.FutureParam (experimental)
-        href: https://BiocParallel.FutureParam.futureverse.org
+      - text: future.p2p (experimental)
+        href: https://future.p2p.futureverse.org
       - text: future.tools (experimental)
         href: https://future.tools.futureverse.org
-      - text: future.mapreduce (experimental)
-        href: https://future.mapreduce.futureverse.org
       - text: marshal (experimental)
         href: https://marshal.futureverse.org
+      - text: rw (experimental)
+        href: https://rw.futureverse.org
     cran:
       icon: fab fa-r-project
       href: https://cloud.r-project.org/package=marshal
-
+      
+search:
+  exclude: ['README_ja.md']
+  
 template:
   params:
     docsearch:
@@ -62,3 +83,5 @@ template:
       index_name: futureverse
       algoliaOptions: { 'facetFilters': ['project:marshal'] }
     ganalytics: G-SB3EQSD9FR
+  bootstrap: 5
+  light-switch: true
