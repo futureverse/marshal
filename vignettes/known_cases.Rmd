@@ -9,7 +9,7 @@ vignette: >
 
 
 ```{r, echo = FALSE}
-known_cases <- system.file("known_cases.json", package = "marshal")
+known_cases <- system.file("known_cases.json", package = "marshal", mustWork = TRUE)
 support <- jsonlite::read_json(known_cases, simplifyVector = TRUE)
 support <- lapply(support, FUN = function(x) {
   if (is.logical(x)) c("no", "yes")[x+1] else x
